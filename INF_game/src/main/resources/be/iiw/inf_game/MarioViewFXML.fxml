@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" fx:id="rootPane2" prefHeight="1000.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="be.iiw.inf_game.MarioViewFXMLController">
+   <children>
+      <Text fx:id="countdown" layoutX="1170.0" layoutY="30.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="98.0" />
+      <Text fx:id="aantalLevensText" layoutX="1180.0" layoutY="40.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="98.0" />
+
+      <AnchorPane fx:id="marioPaneel" prefHeight="1000.0" prefWidth="1280.0" />
+      <AnchorPane fx:id="bodemPane" prefHeight="1000.0" prefWidth="1280.0" />
+
+   </children>
+</AnchorPane>
